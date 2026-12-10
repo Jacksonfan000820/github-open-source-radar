@@ -111,6 +111,8 @@ python src/weekly_ai_video.py --data-dir data --out docs/weekly
 
 产出：`docs/weekly/YYYY-Www.md`（可直接贴 X 或发 Issue）+ `data/weekly/YYYY-Www.json`（下周的基线）。
 
+定时任务模板在 `docs/workflows/weekly-ai-video.yml`。当前 GitHub 令牌没有 `workflow` 权限，暂时没放进 `.github/workflows/`；要启用自动化，把它拷过去再推一次即可。
+
 「值得深挖」的判据是三条同时满足：本周净增为正、最近 14 天有推送、描述不少于 30 字。只涨不维护的项目多半是被转发带起来的，点进去常常没有可用的东西。
 
 ## 自动化

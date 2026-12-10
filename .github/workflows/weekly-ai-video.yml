@@ -1,0 +1,49 @@
+name: Weekly AI video digest
+
+on:
+  schedule:
+    # 周一 01:23 UTC = 09:23 北京时间；避开整点高峰。
+    - cron: "23 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-ai-video
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build weekly digest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python src/weekly_ai_video.py --data-dir data --out docs/weekly
+
+      - name: Commit weekly digest
+        shell: bash
+        run: |
+          git add data/weekly docs/weekly
+          if git diff --cached --quiet; then
+            echo "No weekly digest changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(weekly): AI video digest $(date -u +%G-W%V)"
+          git push

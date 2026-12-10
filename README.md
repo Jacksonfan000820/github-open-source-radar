@@ -94,11 +94,31 @@ python src/radar.py --config config.json --data-dir data --readme README.md
 
 可选环境变量 `GITHUB_TOKEN` 用于提高 API 限额。本仓库的定时任务使用 GitHub 自动生成、仅限本仓库的 Token，不需要个人访问令牌。
 
+## 每周 AI 视频周报
+
+日更雷达解决「今天有什么新的」，周报解决「这一周谁在真正涨」。后者不能靠日榜排名，必须拿同一批仓库在两周之间的星数相减。
+
+```bash
+python src/weekly_ai_video.py --data-dir data --out docs/weekly
+```
+
+口径写在脚本里，不外挂配置：
+
+- 三条查询：`topic:text-to-video`、`topic:ai-video`、`description` 含 `video generation`；星数下限 30，排除 fork 与归档。
+- 排除下载器（yt-dlp）、素材与相册管理（immich）、纯字幕转写——它们描述里也带 video，但跟「生成视频」不是一回事。
+- 净增 = 本周星数 − 上周自己快照的星数。**净增为 0 的项目不进榜**，一周没动对读者没有信息量。
+- 首次运行只建基线，第二周才有净增。这是设计，不是失败。
+
+产出：`docs/weekly/YYYY-Www.md`（可直接贴 X 或发 Issue）+ `data/weekly/YYYY-Www.json`（下周的基线）。
+
+「值得深挖」的判据是三条同时满足：本周净增为正、最近 14 天有推送、描述不少于 30 字。只涨不维护的项目多半是被转发带起来的，点进去常常没有可用的东西。
+
 ## 自动化
 
 - 每天北京时间 08:17 自动扫描。
+- 每周一北京时间 09:23 生成 AI 视频周报。
 - 支持从 Actions 页面手动运行。
-- 测试通过且报告发生变化后，由 `github-actions[bot]` 更新 `README.md` 和 `data/`。
+- 测试通过且报告发生变化后，由 `github-actions[bot]` 更新 `README.md`、`docs/weekly/` 和 `data/`。
 - API 或数据校验失败时任务失败，不覆盖上一份成功报告。
 
 ## 测试

@@ -7,6 +7,7 @@ This repository publishes a configurable radar of public open-source GitHub repo
 ## Repository map
 
 - `src/radar.py`: standard-library scanner, validation, snapshot lifecycle, and README renderer.
+- `src/weekly_ai_video.py`: weekly AI-video digest; self-seeds its own baseline under `data/weekly/` because daily snapshots rarely contain enough video repos to diff.
 - `config.json`: search rules and result limits.
 - `tests/`: deterministic unit tests; tests must not call the live GitHub API.
 - `data/`: generated current and UTC-date history snapshots.
@@ -22,6 +23,7 @@ This repository publishes a configurable radar of public open-source GitHub repo
 - Compute Star deltas only against the previous successful snapshot; do not fabricate first-run deltas.
 - Do not manually edit generated `data/*.json` or the README content between the `RADAR` markers.
 - Keep runtime dependencies in the Python standard library unless the user explicitly approves a production dependency.
+- The weekly digest must diff against its own previous weekly baseline, never against daily snapshots; report `0` deltas as absent rather than listing flat repos.
 - Never store a PAT or token. Actions must use the repository-scoped `GITHUB_TOKEN` with the minimum permissions.
 
 ## Required checks

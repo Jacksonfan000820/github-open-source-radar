@@ -1,4 +1,4 @@
-# GitHub Open Source Radar
+# GitHub 开源项目雷达
 
 一个完全运行在 GitHub 上的开源项目雷达。它使用 GitHub 官方仓库搜索 API 发现近期新晋或持续活跃的高关注项目，并通过相邻成功快照计算 Star 增量。
 

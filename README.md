@@ -8,65 +8,65 @@
 
 ## 最新雷达
 
-- UTC：`2026-12-13T13:33:53Z`
-- 北京时间：`2026-12-13T21:33:53+08:00`
+- UTC：`2026-12-14T14:25:14Z`
+- 北京时间：`2026-12-14T22:25:14+08:00`
 - 数据源：GitHub REST Search repositories API
-- 排除候选：27 个
+- 排除候选：28 个
 - 说明：Star 增量按相邻两次成功快照计算。
 
 ### 新晋热门项目
 
-查询规则：`created:>=2026-11-13 stars:>=100 fork:false archived:false`
+查询规则：`created:>=2026-11-14 stars:>=100 fork:false archived:false`
 
 | 项目 | Stars | 增量 | 语言 | 许可证 | 最近推送 | 简介 |
 |---|---:|---:|---|---|---|---|
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 22,162 | +3222 | Rust | GPL-3.0 | 2026-12-13 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CL… |
-| [larpcity/larp](https://github.com/larpcity/larp) | 16,609 | +259 | HLSL | GPL-3.0 | 2026-12-13 | LarpCity main repository. |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 16,446 | +156 | Rust | MIT | 2026-12-13 | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript… |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 11,189 | +403 | Python | MIT | 2026-12-13 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehan… |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 10,971 | +1470 | C++ | GPL-3.0 | 2026-12-13 | Open an app. You're in iOS. |
-| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 8,476 | +287 | Rust | MIT | 2026-12-12 | - |
-| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 8,260 | +110 | Python | MIT | 2026-11-29 | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,414 | +86 | Rust | Apache-2.0 | 2026-12-13 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and p… |
-| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 7,311 | +115 | C++ | GPL-3.0 | 2026-12-11 | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight… |
-| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 7,271 | +94 | C++ | Apache-2.0 | 2026-12-11 | Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwardi… |
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 7,256 | +160 | Assembly | MIT | 2026-12-13 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 i… |
-| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 7,074 | +2274 | HLSL | GPL-3.0 | 2026-12-12 | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:… |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 6,841 | +429 | JavaScript | MIT | 2026-12-13 | Game-Anything: Play Games. Learn Anything |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 6,806 | +47 | TypeScript | Apache-2.0 | 2026-12-13 | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, De… |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 6,697 | +349 | JavaScript | MIT | 2026-12-13 | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code |
-| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 6,348 | +108 | JavaScript | MIT | 2026-12-13 | Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,064 | +540 | Python | MIT | 2026-12-10 | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs… |
-| [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 5,548 | +51 | JavaScript | GPL-3.0 | 2026-12-13 | Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravit… |
-| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 5,546 | +54 | TypeScript | MIT | 2026-12-13 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%)… |
-| [gary23w/f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers) | 5,499 | +47 | Python | MIT | 2026-12-13 | f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on y… |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 25,460 | +3298 | Rust | GPL-3.0 | 2026-12-14 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CL… |
+| [larpcity/larp](https://github.com/larpcity/larp) | 16,888 | +279 | HLSL | GPL-3.0 | 2026-12-14 | LarpCity main repository. |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 16,666 | +220 | Rust | MIT | 2026-12-14 | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript… |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 12,576 | +1605 | C++ | GPL-3.0 | 2026-12-14 | Open an app. You're in iOS. |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 11,642 | +453 | Python | MIT | 2026-12-14 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehan… |
+| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 9,192 | +2118 | HLSL | GPL-3.0 | 2026-12-14 | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:… |
+| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 8,675 | +199 | Rust | MIT | 2026-12-14 | Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan,… |
+| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 8,337 | +77 | Python | MIT | 2026-11-29 | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 7,924 | +668 | Assembly | MIT | 2026-12-14 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 i… |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,547 | +133 | Rust | Apache-2.0 | 2026-12-13 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and p… |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 7,442 | +131 | C++ | GPL-3.0 | 2026-12-11 | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight… |
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 7,407 | +136 | C++ | Apache-2.0 | 2026-12-11 | Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwardi… |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 7,274 | +433 | JavaScript | MIT | 2026-12-14 | Game-Anything: Play Games. Learn Anything |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | 7,033 | +4075 | Rust | Apache-2.0 | 2026-12-14 | Visual Studio Code, rebuilt in Rust |
+| [gary23w/f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers) | 6,973 | +1474 | Python | MIT | 2026-12-13 | f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on y… |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 6,956 | +259 | JavaScript | MIT | 2026-12-13 | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 6,884 | +78 | TypeScript | Apache-2.0 | 2026-12-14 | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, De… |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,552 | +488 | Python | MIT | 2026-12-14 | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs… |
+| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 6,455 | +107 | JavaScript | MIT | 2026-12-14 | Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 |
+| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 5,628 | +82 | TypeScript | MIT | 2026-12-14 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%)… |
 
 ### 近期活跃项目
 
-查询规则：`pushed:>=2026-12-06 stars:>=1000 fork:false archived:false`
+查询规则：`pushed:>=2026-12-07 stars:>=1000 fork:false archived:false`
 
 | 项目 | Stars | 增量 | 语言 | 许可证 | 最近推送 | 简介 |
 |---|---:|---:|---|---|---|---|
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 504,612 | +151 | Python | MIT | 2026-12-11 | A collective list of free APIs |
-| [morluto/rea](https://github.com/morluto/rea) | 497,975 | +825 | TypeScript | MIT | 2026-12-13 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:… |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,225 | +32 | TypeScript | BSD-3-Clause | 2026-12-13 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,725 | +44 | Python | CC-BY-4.0 | 2026-12-10 | :books: Freely available programming books |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,100 | +59 | TypeScript | MIT | 2026-12-13 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 346,065 | +635 | Shell | MIT | 2026-12-13 | Skills for Real Engineers. Straight from my .agents directory. |
-| [obra/superpowers](https://github.com/obra/superpowers) | 337,092 | +372 | Shell | MIT | 2026-12-12 | An agentic skills framework &amp; software development methodology that works. |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,156 | +538 | JavaScript | MIT | 2026-12-10 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development… |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 294,306 | +458 | TypeScript | MIT | 2026-12-12 | DeepSeek Harness: Everything is a Plugin. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,466 | +43 | Python | MIT | 2026-12-07 | Curated list of project-based tutorials |
-| [react/react](https://github.com/react/react) | 252,563 | +15 | JavaScript | MIT | 2026-12-12 | The library for web and native user interfaces. |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 232,747 | +150 | Rust | MIT | 2026-12-13 | The open source coding agent. |
-| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226,793 | +22 | Python | MIT | 2026-12-08 | All Algorithms implemented in Python |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 219,930 | +273 | TypeScript | AGPL-3.0 | 2026-12-13 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexa… |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 215,148 | +258 | Python | Unlicense | 2026-12-13 | A feature-rich command-line audio/video downloader |
-| [ossu/computer-science](https://github.com/ossu/computer-science) | 213,178 | +217 | HTML | MIT | 2026-12-09 | 🎓 Path to a free self-taught education in Computer Science! |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 211,326 | +1215 | JavaScript | MIT | 2026-12-13 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 201,304 | +10 | C++ | Apache-2.0 | 2026-12-13 | An Open Source Machine Learning Framework for Everyone |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 199,332 | +186 | Go | MIT | 2026-12-13 | A curated list of awesome Go frameworks, libraries and software |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 195,554 | +36 | TypeScript | MIT | 2026-12-13 | Visual Studio Code |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 504,781 | +169 | Python | MIT | 2026-12-13 | A collective list of free APIs |
+| [morluto/rea](https://github.com/morluto/rea) | 499,119 | +1144 | TypeScript | MIT | 2026-12-14 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:… |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,248 | +23 | TypeScript | BSD-3-Clause | 2026-12-14 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,772 | +47 | Python | CC-BY-4.0 | 2026-12-13 | :books: Freely available programming books |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,151 | +51 | TypeScript | MIT | 2026-12-14 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 346,893 | +828 | Shell | MIT | 2026-12-14 | Skills for Real Engineers. Straight from my .agents directory. |
+| [obra/superpowers](https://github.com/obra/superpowers) | 337,652 | +560 | Shell | MIT | 2026-12-12 | An agentic skills framework &amp; software development methodology that works. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,735 | +579 | JavaScript | MIT | 2026-12-14 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development… |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 294,885 | +579 | TypeScript | MIT | 2026-12-14 | DeepSeek Harness: Everything is a Plugin. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291,519 | +53 | Python | MIT | 2026-12-14 | Curated list of project-based tutorials |
+| [react/react](https://github.com/react/react) | 252,582 | +19 | JavaScript | MIT | 2026-12-14 | The library for web and native user interfaces. |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 232,993 | +246 | Rust | MIT | 2026-12-14 | The open source coding agent. |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226,809 | +16 | Python | MIT | 2026-12-08 | All Algorithms implemented in Python |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 220,260 | +330 | TypeScript | AGPL-3.0 | 2026-12-14 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexa… |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 215,443 | +295 | Python | Unlicense | 2026-12-13 | A feature-rich command-line audio/video downloader |
+| [ossu/computer-science](https://github.com/ossu/computer-science) | 213,345 | +167 | HTML | MIT | 2026-12-09 | 🎓 Path to a free self-taught education in Computer Science! |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 212,916 | +1590 | JavaScript | MIT | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 201,781 | 基线 | Python | MIT | 2026-12-14 | Python tool for converting files and office documents to Markdown. |
+| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 201,332 | +28 | C++ | Apache-2.0 | 2026-12-14 | An Open Source Machine Learning Framework for Everyone |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 199,539 | +207 | Go | MIT | 2026-12-14 | A curated list of awesome Go frameworks, libraries and software |
 
 ---
 

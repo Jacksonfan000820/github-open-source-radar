@@ -1,0 +1,2951 @@
+{
+  "baseline": false,
+  "candidate_limit": 100,
+  "categories": [
+    {
+      "key": "new_and_rising",
+      "order": "desc",
+      "query": "created:>=2026-12-03 stars:>=100 fork:false archived:false",
+      "repository_ids": [
+        1497050842,
+        1493371032,
+        1500835946,
+        1489890511,
+        1510691550,
+        1500399727,
+        1496974666,
+        1485412935,
+        1491559010,
+        1498030094,
+        1511861985,
+        1492178819,
+        1485695793,
+        1490952445,
+        1510069953,
+        1497571407,
+        1486665636,
+        1505220364,
+        1511877451,
+        1502548912,
+        1518415022,
+        1511970976,
+        1483717271,
+        1489850156,
+        1490501084,
+        1482853152,
+        1488390077,
+        1489138749,
+        1514814516,
+        1502197773,
+        1484365786,
+        1492916537,
+        1503764845,
+        1484743156,
+        1493139740,
+        1486826869,
+        1516168762,
+        1488346047,
+        1496612577,
+        1485453993,
+        1485631459,
+        1499319429,
+        1495221850,
+        1491927313,
+        1499238862,
+        1498668388,
+        1482457390,
+        1516241454,
+        1492299338,
+        1515697284,
+        1493178280,
+        1482823965,
+        1491626650,
+        1505398900,
+        1493158862,
+        1492355998,
+        1486824926,
+        1493835409,
+        1503106147,
+        1504335604,
+        1496357476,
+        1516759185,
+        1484458695,
+        1516403733,
+        1490508481,
+        1488161652,
+        1493660300,
+        1498891528,
+        1485352195,
+        1482595583,
+        1509944576,
+        1490630298,
+        1498824225,
+        1489654190,
+        1488610675,
+        1503565304,
+        1508604490,
+        1503702522,
+        1482564197,
+        1511521243
+      ],
+      "sort": "stars",
+      "title": "新晋热门项目"
+    },
+    {
+      "key": "active_popular",
+      "order": "desc",
+      "query": "pushed:>=2026-12-26 stars:>=1000 fork:false archived:false",
+      "repository_ids": [
+        1209966933,
+        54346799,
+        28457823,
+        13491895,
+        1103012935,
+        1148788086,
+        1073224795,
+        1136590548,
+        1333065091,
+        88011908,
+        10270250,
+        975734319,
+        1183888342,
+        787076358,
+        307260205,
+        21540759,
+        45717250,
+        41881900,
+        1197021090,
+        658928958,
+        291137,
+        31792824,
+        1075372545,
+        1106996539,
+        1062897,
+        2126244,
+        155220641,
+        721767116,
+        1200597263,
+        1031912724,
+        626805178,
+        132464395,
+        111583593,
+        599320067,
+        589831718,
+        770153867,
+        552661142,
+        793375104,
+        157616880,
+        1179264259,
+        62607227,
+        70107786,
+        184456251,
+        612354784,
+        965415649,
+        1206390571,
+        299354207,
+        23096959,
+        231283452,
+        1162099055,
+        1097346685,
+        1165277268,
+        585146387,
+        1035029907,
+        1201173969,
+        909213664,
+        20580498,
+        1158722119,
+        29028775,
+        655806940,
+        1170821064,
+        455229168,
+        162998479,
+        1048065319,
+        881458615,
+        9384267,
+        199570071,
+        576201,
+        15634981,
+        724712,
+        63539055,
+        1153130349,
+        1177402105,
+        1211139949,
+        214587193,
+        196701619,
+        1223170290,
+        20929025,
+        48378947,
+        872119017,
+        997737944,
+        968197216
+      ],
+      "sort": "stars",
+      "title": "近期活跃项目"
+    }
+  ],
+  "excluded_by_reason": {
+    "license": 38
+  },
+  "excluded_count": 38,
+  "generated_at": "2027-01-02T06:41:05Z",
+  "generated_at_beijing": "2027-01-02T14:41:05+08:00",
+  "report_limit": 20,
+  "repositories": [
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-04-14T00:51:32Z",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "forks": 122593,
+      "id": 1209966933,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "morluto/rea",
+      "open_issues": 1125,
+      "pushed_at": "2026-12-30T17:27:47Z",
+      "star_delta": 1209,
+      "stars": 519807,
+      "url": "https://github.com/morluto/rea"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2016-03-20T23:49:42Z",
+      "description": "A collective list of free APIs",
+      "forks": 58193,
+      "id": 54346799,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "public-apis/public-apis",
+      "open_issues": 4253,
+      "pushed_at": "2027-01-01T19:20:01Z",
+      "star_delta": 216,
+      "stars": 507874,
+      "url": "https://github.com/public-apis/public-apis"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2014-12-24T17:49:19Z",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "forks": 46921,
+      "id": 28457823,
+      "language": "TypeScript",
+      "license": "BSD-3-Clause",
+      "name_with_owner": "freeCodeCamp/freeCodeCamp",
+      "open_issues": 198,
+      "pushed_at": "2026-12-30T19:15:03Z",
+      "star_delta": 43,
+      "stars": 460813,
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2013-10-11T06:50:37Z",
+      "description": ":books: Freely available programming books",
+      "forks": 67481,
+      "id": 13491895,
+      "language": "Python",
+      "license": "CC-BY-4.0",
+      "name_with_owner": "EbookFoundation/free-programming-books",
+      "open_issues": 311,
+      "pushed_at": "2026-12-31T02:30:57Z",
+      "star_delta": 29,
+      "stars": 404686,
+      "url": "https://github.com/EbookFoundation/free-programming-books"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-11-24T10:16:47Z",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "forks": 83375,
+      "id": 1103012935,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "openclaw/openclaw",
+      "open_issues": 9719,
+      "pushed_at": "2027-01-02T06:40:48Z",
+      "star_delta": 58,
+      "stars": 397279,
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-02-03T11:15:53Z",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "forks": 30868,
+      "id": 1148788086,
+      "language": "Shell",
+      "license": "MIT",
+      "name_with_owner": "mattpocock/skills",
+      "open_issues": 241,
+      "pushed_at": "2026-12-28T16:13:44Z",
+      "star_delta": 1344,
+      "stars": 365191,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-10-09T19:45:18Z",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "forks": 30761,
+      "id": 1073224795,
+      "language": "Shell",
+      "license": "MIT",
+      "name_with_owner": "obra/superpowers",
+      "open_issues": 258,
+      "pushed_at": "2027-01-01T00:50:39Z",
+      "star_delta": 434,
+      "stars": 347093,
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-01-18T00:51:51Z",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "forks": 48491,
+      "id": 1136590548,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "affaan-m/ECC",
+      "open_issues": 357,
+      "pushed_at": "2027-01-01T14:37:42Z",
+      "star_delta": 465,
+      "stars": 333274,
+      "url": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-08-13T11:56:32Z",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "forks": 38307,
+      "id": 1333065091,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "deepseek-ai/deepseek-harness",
+      "open_issues": 0,
+      "pushed_at": "2027-01-01T09:58:27Z",
+      "star_delta": 381,
+      "stars": 303868,
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2017-04-12T05:07:46Z",
+      "description": "Curated list of project-based tutorials",
+      "forks": 37002,
+      "id": 88011908,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "practical-tutorials/project-based-learning",
+      "open_issues": 236,
+      "pushed_at": "2026-12-28T06:39:08Z",
+      "star_delta": 52,
+      "stars": 292810,
+      "url": "https://github.com/practical-tutorials/project-based-learning"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2013-05-24T16:15:54Z",
+      "description": "The library for web and native user interfaces.",
+      "forks": 51941,
+      "id": 10270250,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "react/react",
+      "open_issues": 1919,
+      "pushed_at": "2026-12-31T17:22:08Z",
+      "star_delta": 33,
+      "stars": 251836,
+      "url": "https://github.com/react/react"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-04-30T20:08:00Z",
+      "description": "The open source coding agent.",
+      "forks": 33157,
+      "id": 975734319,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "anomalyco/opencode",
+      "open_issues": 3862,
+      "pushed_at": "2027-01-02T06:36:45Z",
+      "star_delta": 358,
+      "stars": 238772,
+      "url": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-03-17T03:28:57Z",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "forks": 15096,
+      "id": 1183888342,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "stablyai/orca",
+      "open_issues": 15626,
+      "pushed_at": "2027-01-02T06:40:54Z",
+      "star_delta": 1653,
+      "stars": 230348,
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2024-04-15T21:02:29Z",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "forks": 11932,
+      "id": 787076358,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "name_with_owner": "firecrawl/firecrawl",
+      "open_issues": 1347,
+      "pushed_at": "2027-01-02T01:28:41Z",
+      "star_delta": 1014,
+      "stars": 228608,
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2020-10-26T04:22:55Z",
+      "description": "A feature-rich command-line audio/video downloader",
+      "forks": 19528,
+      "id": 307260205,
+      "language": "Python",
+      "license": "Unlicense",
+      "name_with_owner": "yt-dlp/yt-dlp",
+      "open_issues": 2764,
+      "pushed_at": "2026-12-26T23:39:35Z",
+      "star_delta": 243,
+      "stars": 220195,
+      "url": "https://github.com/yt-dlp/yt-dlp"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2014-07-06T13:42:15Z",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "forks": 13939,
+      "id": 21540759,
+      "language": "Go",
+      "license": "MIT",
+      "name_with_owner": "avelino/awesome-go",
+      "open_issues": 95,
+      "pushed_at": "2027-01-01T23:24:22Z",
+      "star_delta": 203,
+      "stars": 203461,
+      "url": "https://github.com/avelino/awesome-go"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2015-11-07T01:19:20Z",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "forks": 76857,
+      "id": 45717250,
+      "language": "C++",
+      "license": "Apache-2.0",
+      "name_with_owner": "tensorflow/tensorflow",
+      "open_issues": 3746,
+      "pushed_at": "2027-01-02T05:53:16Z",
+      "star_delta": 38,
+      "stars": 200555,
+      "url": "https://github.com/tensorflow/tensorflow"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2015-09-03T20:23:38Z",
+      "description": "Visual Studio Code",
+      "forks": 43575,
+      "id": 41881900,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "microsoft/vscode",
+      "open_issues": 20650,
+      "pushed_at": "2027-01-02T06:07:52Z",
+      "star_delta": 50,
+      "stars": 195007,
+      "url": "https://github.com/microsoft/vscode"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-03-31T08:58:08Z",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "forks": 106224,
+      "id": 1197021090,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "ultraworkers/claw-code",
+      "open_issues": 3,
+      "pushed_at": "2027-01-02T05:58:50Z",
+      "star_delta": -11,
+      "stars": 194013,
+      "url": "https://github.com/ultraworkers/claw-code"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-06-26T19:39:32Z",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "forks": 20083,
+      "id": 658928958,
+      "language": "Go",
+      "license": "MIT",
+      "name_with_owner": "ollama/ollama",
+      "open_issues": 5352,
+      "pushed_at": "2027-01-02T06:26:38Z",
+      "star_delta": 103,
+      "stars": 192186,
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2009-08-28T18:15:37Z",
+      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+      "forks": 26473,
+      "id": 291137,
+      "language": "Shell",
+      "license": "MIT",
+      "name_with_owner": "ohmyzsh/ohmyzsh",
+      "open_issues": 123,
+      "pushed_at": "2026-12-31T09:25:40Z",
+      "star_delta": 36,
+      "stars": 191927,
+      "url": "https://github.com/ohmyzsh/ohmyzsh"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2015-03-06T22:54:58Z",
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "forks": 31548,
+      "id": 31792824,
+      "language": "Dart",
+      "license": "BSD-3-Clause",
+      "name_with_owner": "flutter/flutter",
+      "open_issues": 13937,
+      "pushed_at": "2026-12-31T16:03:24Z",
+      "star_delta": 18,
+      "stars": 182007,
+      "url": "https://github.com/flutter/flutter"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-10-13T12:12:29Z",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "forks": 29340,
+      "id": 1075372545,
+      "language": "Shell",
+      "license": "MIT",
+      "name_with_owner": "msitarzewski/agency-agents",
+      "open_issues": 301,
+      "pushed_at": "2027-01-01T22:06:52Z",
+      "star_delta": 210,
+      "stars": 179552,
+      "url": "https://github.com/msitarzewski/agency-agents"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-11-30T11:36:31Z",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "forks": 18385,
+      "id": 1106996539,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "open_issues": 339,
+      "pushed_at": "2027-01-02T04:04:27Z",
+      "star_delta": 605,
+      "stars": 178114,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2010-11-08T20:17:14Z",
+      "description": "A collection of useful .gitignore templates",
+      "forks": 81791,
+      "id": 1062897,
+      "language": "",
+      "license": "CC0-1.0",
+      "name_with_owner": "github/gitignore",
+      "open_issues": 27,
+      "pushed_at": "2026-12-31T00:25:06Z",
+      "star_delta": 7,
+      "stars": 177714,
+      "url": "https://github.com/github/gitignore"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2011-07-29T21:19:00Z",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "forks": 78562,
+      "id": 2126244,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "twbs/bootstrap",
+      "open_issues": 436,
+      "pushed_at": "2026-12-31T06:49:44Z",
+      "star_delta": 5,
+      "stars": 175709,
+      "url": "https://github.com/twbs/bootstrap"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2018-10-29T13:56:00Z",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "forks": 35686,
+      "id": 155220641,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "huggingface/transformers",
+      "open_issues": 1255,
+      "pushed_at": "2027-01-01T22:52:30Z",
+      "star_delta": 51,
+      "stars": 170629,
+      "url": "https://github.com/huggingface/transformers"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-11-21T18:24:03Z",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
+      "forks": 12075,
+      "id": 721767116,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "name_with_owner": "clash-verge-rev/clash-verge-rev",
+      "open_issues": 658,
+      "pushed_at": "2027-01-02T06:29:04Z",
+      "star_delta": 245,
+      "stars": 169715,
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-04-03T15:49:07Z",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "forks": 16229,
+      "id": 1200597263,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "Graphify-Labs/graphify",
+      "open_issues": 2165,
+      "pushed_at": "2027-01-01T14:54:31Z",
+      "star_delta": 563,
+      "stars": 168237,
+      "url": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-08-04T14:16:16Z",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "forks": 10714,
+      "id": 1031912724,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "farion1231/cc-switch",
+      "open_issues": 807,
+      "pushed_at": "2027-01-02T04:04:49Z",
+      "star_delta": 149,
+      "stars": 165728,
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-04-12T07:40:24Z",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "forks": 26100,
+      "id": 626805178,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "langgenius/dify",
+      "open_issues": 1879,
+      "pushed_at": "2026-12-31T09:52:14Z",
+      "star_delta": 43,
+      "stars": 164103,
+      "url": "https://github.com/langgenius/dify"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2018-05-07T13:27:00Z",
+      "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
+      "forks": 46020,
+      "id": 132464395,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "Snailclimb/JavaGuide",
+      "open_issues": 7,
+      "pushed_at": "2027-01-01T10:20:45Z",
+      "star_delta": 17,
+      "stars": 160161,
+      "url": "https://github.com/Snailclimb/JavaGuide"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2017-11-21T18:00:27Z",
+      "description": "Display and control your Android device",
+      "forks": 14635,
+      "id": 111583593,
+      "language": "C",
+      "license": "Apache-2.0",
+      "name_with_owner": "Genymobile/scrcpy",
+      "open_issues": 3022,
+      "pushed_at": "2027-01-01T17:28:35Z",
+      "star_delta": 115,
+      "stars": 159973,
+      "url": "https://github.com/Genymobile/scrcpy"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-02-08T22:28:03Z",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "forks": 10607,
+      "id": 599320067,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "langflow-ai/langflow",
+      "open_issues": 1624,
+      "pushed_at": "2027-01-02T01:05:12Z",
+      "star_delta": 10,
+      "stars": 157632,
+      "url": "https://github.com/langflow-ai/langflow"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-01-17T03:15:56Z",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "forks": 18695,
+      "id": 589831718,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "name_with_owner": "Comfy-Org/ComfyUI",
+      "open_issues": 6036,
+      "pushed_at": "2027-01-02T04:10:00Z",
+      "star_delta": 171,
+      "stars": 154336,
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2024-03-11T02:57:34Z",
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "forks": 24572,
+      "id": 770153867,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "harry0703/MoneyPrinterTurbo",
+      "open_issues": 132,
+      "pushed_at": "2027-01-01T02:27:56Z",
+      "star_delta": 110,
+      "stars": 151772,
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2022-10-17T02:58:36Z",
+      "description": "The agent engineering platform.",
+      "forks": 25432,
+      "id": 552661142,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "langchain-ai/langchain",
+      "open_issues": 921,
+      "pushed_at": "2027-01-01T09:08:41Z",
+      "star_delta": 28,
+      "stars": 151445,
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2024-04-29T05:30:25Z",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "forks": 22239,
+      "id": 793375104,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "Shubhamsaboo/awesome-llm-apps",
+      "open_issues": 5,
+      "pushed_at": "2027-01-02T00:07:01Z",
+      "star_delta": 86,
+      "stars": 150281,
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2018-11-14T22:00:57Z",
+      "description": "Collection of publicly available IPTV channels from all over the world",
+      "forks": 8872,
+      "id": 157616880,
+      "language": "TypeScript",
+      "license": "Unlicense",
+      "name_with_owner": "iptv-org/iptv",
+      "open_issues": 20,
+      "pushed_at": "2027-01-02T00:21:57Z",
+      "star_delta": 97,
+      "stars": 148527,
+      "url": "https://github.com/iptv-org/iptv"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-03-11T21:22:45Z",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "forks": 21607,
+      "id": 1179264259,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "garrytan/gstack",
+      "open_issues": 83,
+      "pushed_at": "2027-01-02T06:39:06Z",
+      "star_delta": 206,
+      "stars": 146925,
+      "url": "https://github.com/garrytan/gstack"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2016-07-05T05:00:48Z",
+      "description": "Curated coding interview preparation materials for busy software engineers",
+      "forks": 16916,
+      "id": 62607227,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "yangshun/tech-interview-handbook",
+      "open_issues": 39,
+      "pushed_at": "2027-01-02T05:13:13Z",
+      "star_delta": 14,
+      "stars": 144284,
+      "url": "https://github.com/yangshun/tech-interview-handbook"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2016-10-05T23:32:51Z",
+      "description": "The React Framework",
+      "forks": 32185,
+      "id": 70107786,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "vercel/next.js",
+      "open_issues": 4442,
+      "pushed_at": "2027-01-02T06:37:06Z",
+      "star_delta": 22,
+      "stars": 144257,
+      "url": "https://github.com/vercel/next.js"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2019-05-01T17:44:02Z",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "forks": 8820,
+      "id": 184456251,
+      "language": "C",
+      "license": "MIT",
+      "name_with_owner": "microsoft/PowerToys",
+      "open_issues": 6416,
+      "pushed_at": "2027-01-02T05:54:14Z",
+      "star_delta": 64,
+      "stars": 143432,
+      "url": "https://github.com/microsoft/PowerToys"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-03-10T18:58:00Z",
+      "description": "LLM inference in C/C++",
+      "forks": 28297,
+      "id": 612354784,
+      "language": "C++",
+      "license": "MIT",
+      "name_with_owner": "ggml-org/llama.cpp",
+      "open_issues": 3644,
+      "pushed_at": "2027-01-02T06:28:02Z",
+      "star_delta": 137,
+      "stars": 141607,
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-04-13T05:37:54Z",
+      "description": "Coding agent that runs in your terminal",
+      "forks": 22359,
+      "id": 965415649,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "openai/codex",
+      "open_issues": 32049,
+      "pushed_at": "2026-12-28T18:09:12Z",
+      "star_delta": 133,
+      "stars": 141033,
+      "url": "https://github.com/openai/codex"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-04-09T21:40:26Z",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "forks": 15643,
+      "id": 1206390571,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "name_with_owner": "debpalash/VoiceStudio",
+      "open_issues": 30,
+      "pushed_at": "2027-01-02T06:24:56Z",
+      "star_delta": 482,
+      "stars": 139460,
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2020-09-28T15:36:08Z",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "forks": 22978,
+      "id": 299354207,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "name_with_owner": "rustdesk/rustdesk",
+      "open_issues": 327,
+      "pushed_at": "2027-01-01T16:15:34Z",
+      "star_delta": 152,
+      "stars": 139148,
+      "url": "https://github.com/rustdesk/rustdesk"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2014-08-19T04:33:40Z",
+      "description": "The Go programming language",
+      "forks": 19629,
+      "id": 23096959,
+      "language": "Go",
+      "license": "BSD-3-Clause",
+      "name_with_owner": "golang/go",
+      "open_issues": 10452,
+      "pushed_at": "2026-12-31T02:25:52Z",
+      "star_delta": 31,
+      "stars": 138836,
+      "url": "https://github.com/golang/go"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2020-01-02T01:04:43Z",
+      "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "forks": 16836,
+      "id": 231283452,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "excalidraw/excalidraw",
+      "open_issues": 4000,
+      "pushed_at": "2026-12-28T10:51:00Z",
+      "star_delta": 49,
+      "stars": 138460,
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-02-19T21:44:05Z",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "forks": 9299,
+      "id": 1162099055,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "Leonxlnx/taste-skill",
+      "open_issues": 158,
+      "pushed_at": "2027-01-02T03:47:37Z",
+      "star_delta": 365,
+      "stars": 136374,
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-11-16T01:52:04Z",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "forks": 8303,
+      "id": 1097346685,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "pbakaus/impeccable",
+      "open_issues": 91,
+      "pushed_at": "2027-01-02T04:12:33Z",
+      "star_delta": 428,
+      "stars": 135204,
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-02-24T02:10:24Z",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "forks": 11882,
+      "id": 1165277268,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "Panniantong/Agent-Reach",
+      "open_issues": 341,
+      "pushed_at": "2026-12-28T09:25:09Z",
+      "star_delta": 458,
+      "stars": 132333,
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-01-04T12:43:27Z",
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "forks": 11281,
+      "id": 585146387,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "shadcn-ui/ui",
+      "open_issues": 1856,
+      "pushed_at": "2027-01-01T19:46:46Z",
+      "star_delta": 82,
+      "stars": 132276,
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-08-09T14:03:50Z",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "forks": 17098,
+      "id": 1035029907,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "earendil-works/pi",
+      "open_issues": 333,
+      "pushed_at": "2027-01-02T06:07:57Z",
+      "star_delta": 167,
+      "stars": 131123,
+      "url": "https://github.com/earendil-works/pi"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-04-04T10:03:00Z",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "forks": 7637,
+      "id": 1201173969,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "name_with_owner": "JuliusBrussee/caveman",
+      "open_issues": 248,
+      "pushed_at": "2026-12-29T21:35:16Z",
+      "star_delta": 142,
+      "stars": 129933,
+      "url": "https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2024-12-28T03:31:08Z",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "forks": 24364,
+      "id": 909213664,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "TauricResearch/TradingAgents",
+      "open_issues": 221,
+      "pushed_at": "2026-12-29T21:46:53Z",
+      "star_delta": 99,
+      "stars": 128232,
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2014-06-06T22:56:04Z",
+      "description": "Production-Grade Container Scheduling and Management",
+      "forks": 44656,
+      "id": 20580498,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "name_with_owner": "kubernetes/kubernetes",
+      "open_issues": 3448,
+      "pushed_at": "2027-01-01T20:41:35Z",
+      "star_delta": 26,
+      "stars": 128125,
+      "url": "https://github.com/kubernetes/kubernetes"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-02-15T20:20:26Z",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "forks": 13340,
+      "id": 1158722119,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "addyosmani/agent-skills",
+      "open_issues": 150,
+      "pushed_at": "2026-12-30T03:30:23Z",
+      "star_delta": 203,
+      "stars": 127943,
+      "url": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2015-01-09T18:10:16Z",
+      "description": "A framework for building native applications using React",
+      "forks": 25545,
+      "id": 29028775,
+      "language": "C++",
+      "license": "MIT",
+      "name_with_owner": "react/react-native",
+      "open_issues": 1855,
+      "pushed_at": "2027-01-02T06:39:42Z",
+      "star_delta": 9,
+      "stars": 127283,
+      "url": "https://github.com/react/react-native"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2023-06-19T16:28:59Z",
+      "description": "21 Lessons, Get Started Building with Generative AI ",
+      "forks": 68343,
+      "id": 655806940,
+      "language": "Jupyter Notebook",
+      "license": "MIT",
+      "name_with_owner": "microsoft/generative-ai-for-beginners",
+      "open_issues": 29,
+      "pushed_at": "2027-01-02T06:03:18Z",
+      "star_delta": 41,
+      "stars": 126376,
+      "url": "https://github.com/microsoft/generative-ai-for-beginners"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-03-02T15:01:51Z",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "forks": 20996,
+      "id": 1170821064,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "paperclipai/paperclip",
+      "open_issues": 6922,
+      "pushed_at": "2027-01-02T06:34:54Z",
+      "star_delta": 285,
+      "stars": 126291,
+      "url": "https://github.com/paperclipai/paperclip"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2022-02-03T15:56:27Z",
+      "description": "High performance self-hosted photo and video management solution.",
+      "forks": 8183,
+      "id": 455229168,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "name_with_owner": "immich-app/immich",
+      "open_issues": 734,
+      "pushed_at": "2027-01-02T04:13:34Z",
+      "star_delta": 87,
+      "stars": 125068,
+      "url": "https://github.com/immich-app/immich"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2018-12-24T14:30:48Z",
+      "description": "Hunt down social media accounts by username across social networks",
+      "forks": 14111,
+      "id": 162998479,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "sherlock-project/sherlock",
+      "open_issues": 177,
+      "pushed_at": "2027-01-02T05:12:32Z",
+      "star_delta": 123,
+      "stars": 125013,
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-08-31T20:50:03Z",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "forks": 11107,
+      "id": 1048065319,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "thedotmack/claude-mem",
+      "open_issues": 315,
+      "pushed_at": "2027-01-02T03:44:46Z",
+      "star_delta": 111,
+      "stars": 124922,
+      "url": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2024-10-31T16:00:56Z",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "forks": 14062,
+      "id": 881458615,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "browser-use/browser-use",
+      "open_issues": 553,
+      "pushed_at": "2026-12-28T19:28:53Z",
+      "star_delta": 83,
+      "stars": 124868,
+      "url": "https://github.com/browser-use/browser-use"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2013-04-12T01:47:36Z",
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "forks": 18027,
+      "id": 9384267,
+      "language": "C++",
+      "license": "MIT",
+      "name_with_owner": "electron/electron",
+      "open_issues": 887,
+      "pushed_at": "2027-01-01T13:43:01Z",
+      "star_delta": 1,
+      "stars": 124737,
+      "url": "https://github.com/electron/electron"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2019-07-30T03:47:24Z",
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "forks": 16635,
+      "id": 199570071,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "name_with_owner": "2dust/v2rayN",
+      "open_issues": 16,
+      "pushed_at": "2027-01-02T03:45:09Z",
+      "star_delta": 78,
+      "stars": 124340,
+      "url": "https://github.com/2dust/v2rayN"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2010-03-23T18:58:01Z",
+      "description": "JavaScript 3D Library.",
+      "forks": 37727,
+      "id": 576201,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "mrdoob/three.js",
+      "open_issues": 423,
+      "pushed_at": "2027-01-02T02:57:04Z",
+      "star_delta": 161,
+      "stars": 123891,
+      "url": "https://github.com/mrdoob/three.js"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2014-01-04T16:05:36Z",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "forks": 28271,
+      "id": 15634981,
+      "language": "C++",
+      "license": "MIT",
+      "name_with_owner": "godotengine/godot",
+      "open_issues": 19508,
+      "pushed_at": "2026-12-27T14:14:55Z",
+      "star_delta": 74,
+      "stars": 123439,
+      "url": "https://github.com/godotengine/godot"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2010-06-16T20:39:03Z",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "forks": 16286,
+      "id": 724712,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "rust-lang/rust",
+      "open_issues": 12897,
+      "pushed_at": "2027-01-02T03:59:15Z",
+      "star_delta": 85,
+      "stars": 122774,
+      "url": "https://github.com/rust-lang/rust"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2016-07-17T15:33:47Z",
+      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "forks": 12239,
+      "id": 63539055,
+      "language": "Swift",
+      "license": "CC0-1.0",
+      "name_with_owner": "jaywcjlove/awesome-mac",
+      "open_issues": 4055,
+      "pushed_at": "2027-01-01T17:48:27Z",
+      "star_delta": 69,
+      "stars": 122267,
+      "url": "https://github.com/jaywcjlove/awesome-mac"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-02-08T23:46:22Z",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "forks": 19562,
+      "id": 1153130349,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "pingdotgg/t3code",
+      "open_issues": 3753,
+      "pushed_at": "2027-01-02T06:38:17Z",
+      "star_delta": 1001,
+      "stars": 120749,
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-03-10T01:51:06Z",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "forks": 11661,
+      "id": 1177402105,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "heygen-com/hyperframes",
+      "open_issues": 212,
+      "pushed_at": "2027-01-02T06:39:12Z",
+      "star_delta": 639,
+      "stars": 118384,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-04-15T05:27:37Z",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "forks": 8027,
+      "id": 1211139949,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "tt-a1i/archify",
+      "open_issues": 363,
+      "pushed_at": "2027-01-01T20:50:53Z",
+      "star_delta": 519,
+      "stars": 116921,
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2019-10-12T05:56:49Z",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "forks": 14870,
+      "id": 214587193,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "supabase/supabase",
+      "open_issues": 1814,
+      "pushed_at": "2027-01-01T17:46:22Z",
+      "star_delta": 45,
+      "stars": 116783,
+      "url": "https://github.com/supabase/supabase"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2019-07-13T09:09:37Z",
+      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+      "forks": 4359,
+      "id": 196701619,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "tauri-apps/tauri",
+      "open_issues": 1542,
+      "pushed_at": "2027-01-01T04:44:10Z",
+      "star_delta": 25,
+      "stars": 114468,
+      "url": "https://github.com/tauri-apps/tauri"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2026-04-28T04:25:20Z",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "forks": 12755,
+      "id": 1223170290,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "nexu-io/open-design",
+      "open_issues": 1522,
+      "pushed_at": "2027-01-02T06:26:26Z",
+      "star_delta": 84,
+      "stars": 114366,
+      "url": "https://github.com/nexu-io/open-design"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2014-06-17T15:28:39Z",
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "forks": 13946,
+      "id": 20929025,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "name_with_owner": "microsoft/TypeScript",
+      "open_issues": 5508,
+      "pushed_at": "2026-12-30T21:34:37Z",
+      "star_delta": 25,
+      "stars": 112341,
+      "url": "https://github.com/microsoft/TypeScript"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2015-12-21T15:24:59Z",
+      "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+      "forks": 15416,
+      "id": 48378947,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "name_with_owner": "fatedier/frp",
+      "open_issues": 68,
+      "pushed_at": "2027-01-01T01:05:06Z",
+      "star_delta": 7,
+      "stars": 111392,
+      "url": "https://github.com/fatedier/frp"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2024-10-13T20:29:53Z",
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "forks": 11760,
+      "id": 872119017,
+      "language": "Python",
+      "license": "BSD-3-Clause",
+      "name_with_owner": "D4Vinci/Scrapling",
+      "open_issues": 27,
+      "pushed_at": "2027-01-01T17:05:30Z",
+      "star_delta": 88,
+      "stars": 111327,
+      "url": "https://github.com/D4Vinci/Scrapling"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-06-07T04:32:30Z",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "forks": 14275,
+      "id": 997737944,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "ruvnet/RuView",
+      "open_issues": 501,
+      "pushed_at": "2027-01-02T06:13:11Z",
+      "star_delta": 70,
+      "stars": 111086,
+      "url": "https://github.com/ruvnet/RuView"
+    },
+    {
+      "categories": [
+        "active_popular"
+      ],
+      "created_at": "2025-04-17T17:04:31Z",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "forks": 15296,
+      "id": 968197216,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "google-gemini/gemini-cli",
+      "open_issues": 950,
+      "pushed_at": "2027-01-02T01:34:34Z",
+      "star_delta": 29,
+      "stars": 110528,
+      "url": "https://github.com/google-gemini/gemini-cli"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-15T00:03:35Z",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "forks": 7927,
+      "id": 1497050842,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "walidboulanouar/freefall",
+      "open_issues": 1938,
+      "pushed_at": "2026-12-30T17:25:09Z",
+      "star_delta": 469,
+      "stars": 48870,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-12T01:26:58Z",
+      "description": "A stupidly fast language for building anything.",
+      "forks": 1917,
+      "id": 1493371032,
+      "language": "C",
+      "license": "MIT",
+      "name_with_owner": "anomalyco/blood",
+      "open_issues": 3898,
+      "pushed_at": "2027-01-02T06:38:20Z",
+      "star_delta": 3254,
+      "stars": 36414,
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-17T15:10:54Z",
+      "description": "",
+      "forks": 2937,
+      "id": 1500835946,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "anthropics/rattle",
+      "open_issues": 760,
+      "pushed_at": "2026-12-17T18:59:46Z",
+      "star_delta": 114,
+      "stars": 34877,
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-09T12:52:57Z",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "forks": 2774,
+      "id": 1489890511,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "name_with_owner": "tiann/iDroid",
+      "open_issues": 324,
+      "pushed_at": "2027-01-02T06:09:04Z",
+      "star_delta": 683,
+      "stars": 25753,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-24T22:29:12Z",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "forks": 1708,
+      "id": 1510691550,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "name_with_owner": "fursonek/smooth",
+      "open_issues": 1020,
+      "pushed_at": "2027-01-01T20:32:32Z",
+      "star_delta": 1372,
+      "stars": 15772,
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-17T08:51:46Z",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "forks": 1734,
+      "id": 1500399727,
+      "language": "C",
+      "license": "AGPL-3.0",
+      "name_with_owner": "jonathanmuller/NoModem",
+      "open_issues": 12,
+      "pushed_at": "2027-01-01T21:51:11Z",
+      "star_delta": 51,
+      "stars": 12597,
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-14T22:23:08Z",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "forks": 1567,
+      "id": 1496974666,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "saadkamal/opensky",
+      "open_issues": 169,
+      "pushed_at": "2027-01-01T23:10:35Z",
+      "star_delta": 160,
+      "stars": 10338,
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-06T05:12:35Z",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "forks": 1035,
+      "id": 1485412935,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "HKUDS/Game-Anything",
+      "open_issues": 13,
+      "pushed_at": "2027-01-02T05:14:04Z",
+      "star_delta": 89,
+      "stars": 10315,
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-10T16:25:28Z",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "forks": 1121,
+      "id": 1491559010,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "51bodila/all-uncensored-ai",
+      "open_issues": 81,
+      "pushed_at": "2026-12-28T07:22:11Z",
+      "star_delta": 223,
+      "stars": 10238,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-15T16:09:30Z",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "forks": 1384,
+      "id": 1498030094,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "azakhary/humanoit",
+      "open_issues": 21,
+      "pushed_at": "2027-01-01T08:41:41Z",
+      "star_delta": 171,
+      "stars": 9488,
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-25T22:13:37Z",
+      "description": "A code-first film studio written in Blood",
+      "forks": 615,
+      "id": 1511861985,
+      "language": "C",
+      "license": "MIT",
+      "name_with_owner": "anomalyco/bloodshot",
+      "open_issues": 219,
+      "pushed_at": "2027-01-01T22:29:50Z",
+      "star_delta": 691,
+      "stars": 9284,
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T04:21:45Z",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "forks": 539,
+      "id": 1492178819,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "ACE-Music/ACE-Music-V1-Flash",
+      "open_issues": 73,
+      "pushed_at": "2027-01-02T06:26:31Z",
+      "star_delta": 255,
+      "stars": 9242,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-06T11:32:02Z",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "forks": 1372,
+      "id": 1485695793,
+      "language": "HTML",
+      "license": "MIT",
+      "name_with_owner": "doorlessai/explainer-video",
+      "open_issues": 0,
+      "pushed_at": "2027-01-01T02:45:05Z",
+      "star_delta": 315,
+      "stars": 8666,
+      "url": "https://github.com/doorlessai/explainer-video"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-10T07:24:56Z",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "forks": 184,
+      "id": 1490952445,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "future-agi/omega",
+      "open_issues": 147,
+      "pushed_at": "2027-01-02T06:01:27Z",
+      "star_delta": 196,
+      "stars": 8651,
+      "url": "https://github.com/future-agi/omega"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-24T12:09:19Z",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "forks": 1409,
+      "id": 1510069953,
+      "language": "Go",
+      "license": "MIT",
+      "name_with_owner": "yetone/alma",
+      "open_issues": 1410,
+      "pushed_at": "2027-01-02T06:35:24Z",
+      "star_delta": 128,
+      "stars": 8640,
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-15T09:45:49Z",
+      "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
+      "forks": 867,
+      "id": 1497571407,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "lymvista/DeskDive",
+      "open_issues": 34,
+      "pushed_at": "2027-01-01T19:27:35Z",
+      "star_delta": 142,
+      "stars": 7634,
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-07T06:58:03Z",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "forks": 970,
+      "id": 1486665636,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "sai2fast/zword",
+      "open_issues": 125,
+      "pushed_at": "2026-12-28T21:30:58Z",
+      "star_delta": 82,
+      "stars": 7568,
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-21T06:15:06Z",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "forks": 783,
+      "id": 1505220364,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "21ar/open-ui",
+      "open_issues": 9,
+      "pushed_at": "2026-12-28T22:38:26Z",
+      "star_delta": 180,
+      "stars": 7136,
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-25T22:36:33Z",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "forks": 541,
+      "id": 1511877451,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "context-dot-dev/blood-browser",
+      "open_issues": 476,
+      "pushed_at": "2027-01-02T06:21:32Z",
+      "star_delta": 453,
+      "stars": 6449,
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-18T20:56:48Z",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "forks": 558,
+      "id": 1502548912,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "Bndrwe/bob",
+      "open_issues": 92,
+      "pushed_at": "2027-01-02T02:27:42Z",
+      "star_delta": 317,
+      "stars": 5775,
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-30T17:21:59Z",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "forks": 279,
+      "id": 1518415022,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "DeadInternetStudios/wet-pixels",
+      "open_issues": 3,
+      "pushed_at": "2027-01-01T20:13:41Z",
+      "star_delta": 1233,
+      "stars": 5506,
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-26T01:02:34Z",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "forks": 411,
+      "id": 1511970976,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "name_with_owner": "everettjf/PocketNT",
+      "open_issues": 262,
+      "pushed_at": "2027-01-02T06:36:27Z",
+      "star_delta": 864,
+      "stars": 5460,
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-04T16:03:58Z",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "forks": 396,
+      "id": 1483717271,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "NVlabs/nanolize",
+      "open_issues": 32,
+      "pushed_at": "2026-12-30T15:52:33Z",
+      "star_delta": 148,
+      "stars": 4911,
+      "url": "https://github.com/NVlabs/nanolize"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-09T12:17:22Z",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "forks": 512,
+      "id": 1489850156,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "name_with_owner": "Misakago/langcore-live2d-studio",
+      "open_issues": 75,
+      "pushed_at": "2027-01-01T08:28:39Z",
+      "star_delta": 33,
+      "stars": 4354,
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-09T22:03:13Z",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "forks": 920,
+      "id": 1490501084,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "51bodila/quant-trading-math",
+      "open_issues": 9,
+      "pushed_at": "2026-12-10T17:31:23Z",
+      "star_delta": 66,
+      "stars": 4292,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-04T00:52:37Z",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "forks": 329,
+      "id": 1482853152,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "xikhar/pixelcore",
+      "open_issues": 10,
+      "pushed_at": "2026-12-27T01:39:36Z",
+      "star_delta": 71,
+      "stars": 4136,
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-08T11:49:20Z",
+      "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "forks": 353,
+      "id": 1488390077,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "anshpay/simbox",
+      "open_issues": 8,
+      "pushed_at": "2027-01-01T18:56:35Z",
+      "star_delta": 12,
+      "stars": 3878,
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-08T23:15:03Z",
+      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "forks": 450,
+      "id": 1489138749,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "stencil-hq/tern",
+      "open_issues": 688,
+      "pushed_at": "2027-01-02T06:32:10Z",
+      "star_delta": 40,
+      "stars": 3712,
+      "url": "https://github.com/stencil-hq/tern"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-28T08:05:24Z",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "forks": 345,
+      "id": 1514814516,
+      "language": "Kotlin",
+      "license": "AGPL-3.0",
+      "name_with_owner": "NarYuki/Droidmony",
+      "open_issues": 151,
+      "pushed_at": "2027-01-02T04:39:57Z",
+      "star_delta": 297,
+      "stars": 3702,
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-18T15:11:56Z",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "forks": 5,
+      "id": 1502197773,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "Taichu-AI/ZDTaichu5.1-4B",
+      "open_issues": 1,
+      "pushed_at": "2026-12-25T16:03:26Z",
+      "star_delta": 267,
+      "stars": 3631,
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-05T06:13:39Z",
+      "description": "",
+      "forks": 400,
+      "id": 1484365786,
+      "language": "C++",
+      "license": "MIT",
+      "name_with_owner": "MiniMax-AI/MFlashKV",
+      "open_issues": 28,
+      "pushed_at": "2027-01-01T16:48:43Z",
+      "star_delta": 7,
+      "stars": 3564,
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T16:31:45Z",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "forks": 505,
+      "id": 1492916537,
+      "language": "C++",
+      "license": "MIT",
+      "name_with_owner": "petergpt/cpp-3d-styles",
+      "open_issues": 4,
+      "pushed_at": "2026-12-20T09:30:06Z",
+      "star_delta": 87,
+      "stars": 3535,
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-19T22:45:06Z",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "forks": 283,
+      "id": 1503764845,
+      "language": "Swift",
+      "license": "MIT",
+      "name_with_owner": "PycKamil/skyfall",
+      "open_issues": 51,
+      "pushed_at": "2027-01-01T10:49:00Z",
+      "star_delta": 33,
+      "stars": 3478,
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-05T14:06:06Z",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "forks": 1735,
+      "id": 1484743156,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "Covex-Code/covex-neuron",
+      "open_issues": 18,
+      "pushed_at": "2026-12-31T14:59:51Z",
+      "star_delta": 2,
+      "stars": 3418,
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T20:13:49Z",
+      "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+      "forks": 283,
+      "id": 1493139740,
+      "language": "HLSL",
+      "license": "GPL-3.0",
+      "name_with_owner": "recompdev/tequila",
+      "open_issues": 474,
+      "pushed_at": "2027-01-02T05:30:43Z",
+      "star_delta": 241,
+      "stars": 3412,
+      "url": "https://github.com/recompdev/tequila"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-07T09:36:26Z",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "forks": 312,
+      "id": 1486826869,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "Rover1218/PixelPerch",
+      "open_issues": 47,
+      "pushed_at": "2027-01-02T06:25:16Z",
+      "star_delta": 119,
+      "stars": 3387,
+      "url": "https://github.com/Rover1218/PixelPerch"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-29T06:10:22Z",
+      "description": "",
+      "forks": 663,
+      "id": 1516168762,
+      "language": "Lean",
+      "license": "Apache-2.0",
+      "name_with_owner": "constantterm/gln",
+      "open_issues": 281,
+      "pushed_at": "2026-12-29T06:49:31Z",
+      "star_delta": 130,
+      "stars": 3163,
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-08T11:07:44Z",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "forks": 278,
+      "id": 1488346047,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "erkamyaman/sleepytoken",
+      "open_issues": 11,
+      "pushed_at": "2027-01-01T19:57:32Z",
+      "star_delta": 39,
+      "stars": 3074,
+      "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-14T16:35:31Z",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "forks": 627,
+      "id": 1496612577,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "nexu-io/opentv",
+      "open_issues": 76,
+      "pushed_at": "2027-01-02T06:22:54Z",
+      "star_delta": 35,
+      "stars": 3025,
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-06T06:16:11Z",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+      "forks": 317,
+      "id": 1485453993,
+      "language": "Go",
+      "license": "MIT",
+      "name_with_owner": "Aditya1404Sal/wasmdroid",
+      "open_issues": 3,
+      "pushed_at": "2026-12-31T19:42:43Z",
+      "star_delta": 43,
+      "stars": 2996,
+      "url": "https://github.com/Aditya1404Sal/wasmdroid"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-06T10:15:16Z",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "forks": 211,
+      "id": 1485631459,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "QwinkleTee/fastsh",
+      "open_issues": 93,
+      "pushed_at": "2026-12-23T06:18:20Z",
+      "star_delta": 26,
+      "stars": 2991,
+      "url": "https://github.com/QwinkleTee/fastsh"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-16T14:01:50Z",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "forks": 336,
+      "id": 1499319429,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "SirilLM/siri-llm",
+      "open_issues": 33,
+      "pushed_at": "2026-12-20T03:08:52Z",
+      "star_delta": 22,
+      "stars": 2988,
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-13T16:05:35Z",
+      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+      "forks": 140,
+      "id": 1495221850,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "name_with_owner": "aliumutidiz/frame-rust",
+      "open_issues": 16,
+      "pushed_at": "2027-01-01T17:52:03Z",
+      "star_delta": 90,
+      "stars": 2982,
+      "url": "https://github.com/aliumutidiz/frame-rust"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-10T22:43:24Z",
+      "description": "",
+      "forks": 283,
+      "id": 1491927313,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "name_with_owner": "larp-more-better/larp-more-better",
+      "open_issues": 1040,
+      "pushed_at": "2026-12-26T16:20:23Z",
+      "star_delta": 24,
+      "stars": 2963,
+      "url": "https://github.com/larp-more-better/larp-more-better"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-16T12:56:18Z",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "forks": 256,
+      "id": 1499238862,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "TiElixir/blender-anything",
+      "open_issues": 0,
+      "pushed_at": "2027-01-02T05:40:26Z",
+      "star_delta": 24,
+      "stars": 2931,
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-16T03:30:17Z",
+      "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+      "forks": 182,
+      "id": 1498668388,
+      "language": "C",
+      "license": "MIT",
+      "name_with_owner": "Cosmo/pectin",
+      "open_issues": 14,
+      "pushed_at": "2027-01-01T23:55:36Z",
+      "star_delta": 44,
+      "stars": 2824,
+      "url": "https://github.com/Cosmo/pectin"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-03T17:21:01Z",
+      "description": "",
+      "forks": 659,
+      "id": 1482457390,
+      "language": "Lean",
+      "license": "CC0-1.0",
+      "name_with_owner": "anthropics/crypto-notes",
+      "open_issues": 0,
+      "pushed_at": "2026-12-22T19:17:42Z",
+      "star_delta": 4,
+      "stars": 2767,
+      "url": "https://github.com/anthropics/crypto-notes"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-29T07:20:14Z",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "forks": 256,
+      "id": 1516241454,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "mino-minomushi/NatuPy",
+      "open_issues": 2,
+      "pushed_at": "2027-01-01T12:03:15Z",
+      "star_delta": null,
+      "stars": 2702,
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T06:47:32Z",
+      "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+      "forks": 336,
+      "id": 1492299338,
+      "language": "",
+      "license": "MIT",
+      "name_with_owner": "museaigen/awesome-muse-prompts",
+      "open_issues": 1,
+      "pushed_at": "2026-12-30T09:19:12Z",
+      "star_delta": 80,
+      "stars": 2681,
+      "url": "https://github.com/museaigen/awesome-muse-prompts"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-28T20:59:58Z",
+      "description": "Endless honeypot maze for AI attack agents",
+      "forks": 372,
+      "id": 1515697284,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "colombo-77/Trapman",
+      "open_issues": 48,
+      "pushed_at": "2027-01-01T18:27:24Z",
+      "star_delta": null,
+      "stars": 2659,
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T20:58:48Z",
+      "description": "",
+      "forks": 472,
+      "id": 1493178280,
+      "language": "Objective-C",
+      "license": "GPL-3.0",
+      "name_with_owner": "lostfnm/hotd0g",
+      "open_issues": 1,
+      "pushed_at": "2026-12-11T23:09:26Z",
+      "star_delta": 2,
+      "stars": 2624,
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-04T00:10:37Z",
+      "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
+      "forks": 367,
+      "id": 1482823965,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "igorsyrbu/openboard",
+      "open_issues": 85,
+      "pushed_at": "2027-01-01T07:22:05Z",
+      "star_delta": 165,
+      "stars": 2435,
+      "url": "https://github.com/igorsyrbu/openboard"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-10T17:27:35Z",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "forks": 112,
+      "id": 1491626650,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "anomalyco/tear",
+      "open_issues": 84,
+      "pushed_at": "2027-01-02T05:38:33Z",
+      "star_delta": 25,
+      "stars": 2424,
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-21T09:14:37Z",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "forks": 194,
+      "id": 1505398900,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "pingdotgg/t3os",
+      "open_issues": 104,
+      "pushed_at": "2027-01-01T23:29:24Z",
+      "star_delta": 189,
+      "stars": 2397,
+      "url": "https://github.com/pingdotgg/t3os"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T20:35:36Z",
+      "description": "",
+      "forks": 333,
+      "id": 1493158862,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "SamG-Coder/ProcThreeTree",
+      "open_issues": 2,
+      "pushed_at": "2027-01-01T22:42:38Z",
+      "star_delta": 47,
+      "stars": 2373,
+      "url": "https://github.com/SamG-Coder/ProcThreeTree"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-11T07:48:09Z",
+      "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "forks": 178,
+      "id": 1492355998,
+      "language": "JavaScript",
+      "license": "MIT",
+      "name_with_owner": "fournarin/claymation",
+      "open_issues": 37,
+      "pushed_at": "2027-01-02T06:34:12Z",
+      "star_delta": 131,
+      "stars": 2340,
+      "url": "https://github.com/fournarin/claymation"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-07T09:34:39Z",
+      "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+      "forks": 155,
+      "id": 1486824926,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "name_with_owner": "mirabase/mirabase",
+      "open_issues": 250,
+      "pushed_at": "2027-01-02T06:34:47Z",
+      "star_delta": 85,
+      "stars": 2323,
+      "url": "https://github.com/mirabase/mirabase"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-12T11:38:12Z",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "forks": 184,
+      "id": 1493835409,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "name_with_owner": "huami1314/Facet",
+      "open_issues": 116,
+      "pushed_at": "2026-12-31T08:22:32Z",
+      "star_delta": 24,
+      "stars": 2298,
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-19T10:07:18Z",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "forks": 381,
+      "id": 1503106147,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "khanhduytran0/3uFPSync",
+      "open_issues": 3,
+      "pushed_at": "2026-12-19T10:30:45Z",
+      "star_delta": 3,
+      "stars": 2285,
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-20T12:23:43Z",
+      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+      "forks": 155,
+      "id": 1504335604,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "thom-heinrich/piratecontextprotocol",
+      "open_issues": 25,
+      "pushed_at": "2026-12-30T11:28:46Z",
+      "star_delta": 79,
+      "stars": 2270,
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-14T13:17:13Z",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "forks": 220,
+      "id": 1496357476,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "rustyardorg/rustyard",
+      "open_issues": 75,
+      "pushed_at": "2027-01-02T03:16:00Z",
+      "star_delta": 83,
+      "stars": 2267,
+      "url": "https://github.com/rustyardorg/rustyard"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-29T14:47:44Z",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "forks": 126,
+      "id": 1516759185,
+      "language": "",
+      "license": "MIT",
+      "name_with_owner": "anomalyco/bleed",
+      "open_issues": 24,
+      "pushed_at": "2027-01-02T06:38:48Z",
+      "star_delta": null,
+      "stars": 2241,
+      "url": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-05T08:21:46Z",
+      "description": "我将如闪电般空降！",
+      "forks": 125,
+      "id": 1484458695,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "name_with_owner": "BilibiliSponsorBlock/plugin",
+      "open_issues": 7,
+      "pushed_at": "2026-12-27T14:27:57Z",
+      "star_delta": 21,
+      "stars": 2237,
+      "url": "https://github.com/BilibiliSponsorBlock/plugin"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-29T09:47:29Z",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "forks": 69,
+      "id": 1516403733,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "andrew-babo/gflow4ai",
+      "open_issues": 2,
+      "pushed_at": "2027-01-01T05:46:30Z",
+      "star_delta": 19,
+      "stars": 2180,
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-09T22:12:08Z",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "forks": 157,
+      "id": 1490508481,
+      "language": "",
+      "license": "MIT",
+      "name_with_owner": "warpdotdev/open-factory-spec",
+      "open_issues": 8,
+      "pushed_at": "2026-12-18T20:14:56Z",
+      "star_delta": 138,
+      "stars": 2180,
+      "url": "https://github.com/warpdotdev/open-factory-spec"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-08T08:20:41Z",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "forks": 128,
+      "id": 1488161652,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "mikutyan4/P-Accept",
+      "open_issues": 13,
+      "pushed_at": "2027-01-02T06:31:24Z",
+      "star_delta": 17,
+      "stars": 2091,
+      "url": "https://github.com/mikutyan4/P-Accept"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-12T08:03:30Z",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向取证、提示词反推、3级拆片档案、6语言HTML/PDF报告、高保真复刻标准、开源生态实时检索与纯代码动画导演",
+      "forks": 276,
+      "id": 1493660300,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "zhenbai123/GPT-code-video-skills",
+      "open_issues": 5,
+      "pushed_at": "2026-12-28T02:35:49Z",
+      "star_delta": 29,
+      "stars": 2074,
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-16T07:40:07Z",
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "forks": 141,
+      "id": 1498891528,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "name_with_owner": "yushu-ing/MacOverseas",
+      "open_issues": 2,
+      "pushed_at": "2026-12-31T02:05:49Z",
+      "star_delta": 11,
+      "stars": 2059,
+      "url": "https://github.com/yushu-ing/MacOverseas"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-06T03:33:08Z",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "forks": 225,
+      "id": 1485352195,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "gogoymh/ontology-anything",
+      "open_issues": 4,
+      "pushed_at": "2027-01-02T06:31:52Z",
+      "star_delta": 15,
+      "stars": 2004,
+      "url": "https://github.com/gogoymh/ontology-anything"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-03T19:33:16Z",
+      "description": "Your blender workflows now faster",
+      "forks": 151,
+      "id": 1482595583,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name_with_owner": "EL4CTEO/rust-blender-mcp",
+      "open_issues": 5,
+      "pushed_at": "2026-12-31T22:06:46Z",
+      "star_delta": 116,
+      "stars": 1976,
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-24T10:10:00Z",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "forks": 6,
+      "id": 1509944576,
+      "language": "JavaScript",
+      "license": "CC-BY-4.0",
+      "name_with_owner": "canaone-ca/canada-one",
+      "open_issues": 0,
+      "pushed_at": "2027-01-01T08:00:19Z",
+      "star_delta": -2,
+      "stars": 1952,
+      "url": "https://github.com/canaone-ca/canada-one"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-10T00:58:14Z",
+      "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+      "forks": 112,
+      "id": 1490630298,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "KrisWuli006/k-graph-saas",
+      "open_issues": 2,
+      "pushed_at": "2027-01-02T05:07:22Z",
+      "star_delta": 3,
+      "stars": 1952,
+      "url": "https://github.com/KrisWuli006/k-graph-saas"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-16T06:32:18Z",
+      "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "forks": 267,
+      "id": 1498824225,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "name_with_owner": "MiG-NJU/MiniSkydive",
+      "open_issues": 53,
+      "pushed_at": "2027-01-01T03:14:30Z",
+      "star_delta": 58,
+      "stars": 1923,
+      "url": "https://github.com/MiG-NJU/MiniSkydive"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-09T09:17:43Z",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "forks": 268,
+      "id": 1489654190,
+      "language": "Jupyter Notebook",
+      "license": "MIT",
+      "name_with_owner": "facebookresearch/universal-brain",
+      "open_issues": 18,
+      "pushed_at": "2026-12-26T17:18:12Z",
+      "star_delta": 8,
+      "stars": 1894,
+      "url": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-08T14:52:28Z",
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "forks": 111,
+      "id": 1488610675,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "anomalyco/baku",
+      "open_issues": 85,
+      "pushed_at": "2027-01-02T06:34:46Z",
+      "star_delta": null,
+      "stars": 1891,
+      "url": "https://github.com/anomalyco/baku"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-19T18:23:00Z",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "forks": 253,
+      "id": 1503565304,
+      "language": "HTML",
+      "license": "MIT",
+      "name_with_owner": "RitOnchain/opentick",
+      "open_issues": 8,
+      "pushed_at": "2026-12-20T10:27:21Z",
+      "star_delta": 18,
+      "stars": 1875,
+      "url": "https://github.com/RitOnchain/opentick"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-23T12:08:43Z",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "forks": 337,
+      "id": 1508604490,
+      "language": "Python",
+      "license": "MIT",
+      "name_with_owner": "cihataykas/talktofit-3d-exercises",
+      "open_issues": 22,
+      "pushed_at": "2027-01-01T16:38:02Z",
+      "star_delta": null,
+      "stars": 1864,
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-19T21:14:14Z",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "forks": 481,
+      "id": 1503702522,
+      "language": "TypeScript",
+      "license": "MIT",
+      "name_with_owner": "Sudhendra/pretrain-index",
+      "open_issues": 3,
+      "pushed_at": "2026-12-28T17:55:13Z",
+      "star_delta": 3,
+      "stars": 1847,
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-03T19:02:01Z",
+      "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+      "forks": 179,
+      "id": 1482564197,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "name_with_owner": "hridaya423/kelvin",
+      "open_issues": 11,
+      "pushed_at": "2027-01-02T06:28:21Z",
+      "star_delta": null,
+      "stars": 1825,
+      "url": "https://github.com/hridaya423/kelvin"
+    },
+    {
+      "categories": [
+        "new_and_rising"
+      ],
+      "created_at": "2026-12-25T15:26:17Z",
+      "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "forks": 276,
+      "id": 1511521243,
+      "language": "Rust",
+      "license": "MIT",
+      "name_with_owner": "AliSharjeell/BUADive",
+      "open_issues": 27,
+      "pushed_at": "2027-01-02T06:39:22Z",
+      "star_delta": null,
+      "stars": 1784,
+      "url": "https://github.com/AliSharjeell/BUADive"
+    }
+  ],
+  "schema_version": 1,
+  "source": "GitHub REST Search repositories API"
+}
